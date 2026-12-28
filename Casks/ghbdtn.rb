@@ -1,6 +1,6 @@
 cask "ghbdtn" do
   version "0.1.0-beta.1"
-  sha256 "794f301b057a2215e678378c87d93153610a519217cd6ba10149d0b8e6845146"
+  sha256 "989c345b60e3de52bdf9cc4359356168efb007ae30349c1269ddd8277ac98294"
 
   url "https://github.com/PaulCoffe/Ghbdtn/releases/download/v#{version}/Ghbdtn-v#{version}-arm64.dmg"
   name "Ghbdtn"
